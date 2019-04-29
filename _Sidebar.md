@@ -1,0 +1,1 @@
+[Home](https://github.com/tavicu/homebridge-samsung-tizen/wiki)
