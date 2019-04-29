@@ -1,0 +1,1 @@
+Welcome to the homebridge-samsung-tizen wiki!
