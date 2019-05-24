@@ -28,6 +28,8 @@ You can find a detalied example of how the config file should look [over here](h
 
 The **IP address** and **MAC address** are required in order to send the commands and wake the TV with **WoL** (Wake on LAN) protocol!
 
+Check [Configuration page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Configuration) for more config options!
+
 ```
 "platforms": [
     {
@@ -42,8 +44,6 @@ The **IP address** and **MAC address** are required in order to send the command
     }
 ]
 ```
-
-Check [this page]() for more config options!
 
 ## 5. Pairing
 
