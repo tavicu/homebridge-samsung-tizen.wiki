@@ -2,7 +2,7 @@ Since iOS 12.2 TVs can be controled from Remote Control.
 
 There is a default mapping of the buttons but you can change it if you want.
 
-![](http://octavian.work/ezgif-4-d5c45aa5f049.gif)
+![](https://octavian.work/ezgif-4-d5c45aa5f049.gif)
 
 ### Default mapping
 
