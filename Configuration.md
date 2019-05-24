@@ -27,9 +27,9 @@ Example of basic configuration:
 | name | - | **Required** Name of the device for HomeKit |
 | ip | - | **Required** The IP address of the device. I recommend setting a static IP for the device on your router settings |
 | mac | - | **Required** The MAC address of the device. This is required to turn the TV ON |
-| keys | - | Changing the default keys for buttons from Remote Control. Read more [here]() |
-| inputs | - | Custom inputs. Read more [here]() |
-| switches | - | Custom switches. Read more [here]() |
+| keys | - | Changing the default keys for buttons from Remote Control. Read more **[here](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Keys)** |
+| inputs | - | Custom inputs. Read more **[here](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Inputs)** |
+| switches | - | Custom switches. Read more **[here](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Switches)** |
 | [delay](#delay) | `400` | The delay between commands in miliseconds |
 | [refresh](#refresh) | `{main: 10000, switch: 30000}` | Intervals for refreshing accessories in the background |
 
