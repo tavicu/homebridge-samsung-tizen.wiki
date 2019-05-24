@@ -5,7 +5,7 @@ Here are listed the most common issues that users had using the plugin.
 
 **Before opening an Issue make sure you checked the documentation for a solution to your problem.**
 
-Make sure your TV is compatible with the plugin! Check [Installation page]() to see how to do it!
+Make sure your TV is compatible with the plugin! Check [Installation page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Installation) to see how to do it!
 
 Try to describe your problem in a few words and how i can replicate it!
 
