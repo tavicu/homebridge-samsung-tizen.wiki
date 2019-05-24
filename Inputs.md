@@ -4,6 +4,8 @@ Inputs have two types. They can open an [Application](https://github.com/tavicu/
 
 You can read more about how those types work in [Switches page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Switches).
 
+![](https://octavian.work/ezgif-4-7bbb5c0838bd.gif)
+
 ```
 {
     "name": "Bedroom TV",
