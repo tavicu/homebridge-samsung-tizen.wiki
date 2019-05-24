@@ -1,5 +1,3 @@
-# Installation
-
 Follow this page to find out how to install and configure the plugin!
 
 ## 1. Check if TV is compatible
