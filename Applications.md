@@ -5,6 +5,7 @@ If you don't find what you are looking for you can start the homebridge server w
 Please make sure your TV is ON and paired.
 
 If you have a problem and the table is not showing read the steps from [Common Issues page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Common-Issues) on **[how to open an issue](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Common-Issues#how-to-open-a-new-issue)**.
+
 **Posting the logs from debug it's a must!**
 
 | Application | ID |
