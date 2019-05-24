@@ -1,5 +1,3 @@
-# homebridge-samsung-tizen
-
 This is a plugin for [homebridge](https://github.com/nfarina/homebridge).
 It allows you to control your Samsung TV with HomeKit and Siri.
 
