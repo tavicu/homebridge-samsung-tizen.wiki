@@ -64,3 +64,5 @@ In order to do this follow this steps:
 - TV should appear on **Nearby Accessories** section
 - Click on it and follow the steps in order to add it
 - The `PIN` is the code you set in **config.json** file on `bridge` - `pin`
+
+![](http://octavian.work/ezgif-4-89be70ac1218.gif)
