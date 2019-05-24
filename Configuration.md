@@ -24,10 +24,10 @@ Example of basic configuration:
 
 | Name | Default | Description |
 | :------------ | :------------ | :------------ |
-| [name]() | - | **Required** Name of the device for HomeKit |
-| [ip]() | - | **Required** The IP address of the device. I recommend setting a static IP for the device on your router settings |
-| [mac]() | - | **Required** The MAC address of the device. This is required to turn the TV ON |
-| [delay]() | `400` | The delay between commands in miliseconds |
+| name | - | **Required** Name of the device for HomeKit |
+| ip | - | **Required** The IP address of the device. I recommend setting a static IP for the device on your router settings |
+| mac | - | **Required** The MAC address of the device. This is required to turn the TV ON |
+| [delay](#delay) | `400` | The delay between commands in miliseconds |
 | [refresh]() | `{main: 10000, switch: 30000}` | Intervals for refreshing accessories in the background |
 | [keys]() | - | Changing the default keys for buttons from Remote Control. Read more [here]() |
 | [inputs]() | - | Custom inputs. Read more [here]() |
