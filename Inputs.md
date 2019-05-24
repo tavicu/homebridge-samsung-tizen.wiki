@@ -1,8 +1,8 @@
 Since iOS 12.2 you can add custom inputs for every TV.
 
-Inputs have two types. They can open an [Application]() or run a [Command]().
+Inputs have two types. They can open an [Application](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Applications) or run a [Command](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Switches#command).
 
-You can read more about how those types work in [Switches page]().
+You can read more about how those types work in [Switches page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Switches).
 
 ```
 {
