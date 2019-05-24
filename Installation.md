@@ -59,8 +59,8 @@ This means that TV will not appear in your Home App until you add them!
 
 In order to do this follow this steps:
 - Open the Home App
-- Go to *Add Accessory*
-- On the bottom click *Don't Have a Code or Can't scan?*
-- TV should appear on *Nearby Accessories* section
+- Go to **Add Accessory**
+- On the bottom click **Don't Have a Code or Can't scan?**
+- TV should appear on **Nearby Accessories** section
 - Click on it and follow the steps in order to add it
 - The `PIN` is the code you set in **config.json** file on `bridge` - `pin`
