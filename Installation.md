@@ -65,4 +65,4 @@ In order to do this follow this steps:
 - Click on it and follow the steps in order to add it
 - The `PIN` is the code you set in **config.json** file on `bridge` - `pin`
 
-![](http://octavian.work/ezgif-4-89be70ac1218.gif)
+![](https://octavian.work/ezgif-4-89be70ac1218.gif)
