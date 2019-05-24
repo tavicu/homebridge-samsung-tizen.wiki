@@ -24,7 +24,7 @@ This for example will: Set a sleep time for 60 minutes, mute the TV, change the 
 | :------------ | :------------ |
 | name | **Required** Name of the switch for HomeKit. The device name will be appended |
 | [power](#power) | Power on TV before running actions |
-| [app](#application) | Open a selected application. You can get the application id from [Applications page]() |
+| [app](#application) | Open a selected application. You can get the application id from [Applications page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Applications) |
 | [sleep](#sleep) | This will turn OFF the TV after a specific time |
 | [mute](#mute) | Send the mute command |
 | [channel](#channel) | Switch TV to a channel |
@@ -45,7 +45,7 @@ Example of sending the `KEY_VOLUP` command after the TV will be turned ON:
 
 You have the option to open an application that is installed on the TV.
 
-Check the [Application page]() where you can find more informations on how to get the ids of applications.
+Check the [Applications page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Applications) where you can find more informations on how to get the ids of applications.
 
 Example of opening the Netflix app:
 ```
