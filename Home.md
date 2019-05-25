@@ -8,6 +8,16 @@ In case you didn't find your answer make sure to follow the indications from tha
 
 **Issues that are opened without reading this documentation will be closed right away!**
 
+***
+
+At first when I developed this plugin I did it because nothing was working fine! After having a good version I released it to public so others can enjoy it :)
+A few months later and the plugin started to be a success. So people wanted to have new features implemented!
+
+Maintaining the plugin and adding new features it's made in my spare time!
+If you do want to help me first you can **star this plugin**. And if you realllly want to help me, you can donate through [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5QLCDRNH77Z9L&source=url) whatever you think I deserve :D
+
+***
+
 ## Important Notes
 - The Tizen API will not work if the TV is powered down. In order to turn the TV on we send a WoL (Wake on LAN) command to the **MAC address**. That's why the **IP address** and **MAC address** are **required**.
 
