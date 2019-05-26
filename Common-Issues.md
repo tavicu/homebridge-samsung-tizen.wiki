@@ -51,3 +51,10 @@ Try to hard reset your TV. To do this turn ON the TV then press on power key fro
 ### - TV is always asking for permissions
 
 On TV go to `Settings` - `General` - `External Device Manager` - `Device Connection Manager` and set `Access Notification` to `Off`.
+
+***
+
+### - Inputs are appearing like separate accessories
+
+Sometimes when you add Inputs it takes some time for HomeKit to make the link between inputs and TV.
+You can try restarting the Home app. If it's still not working just wait a few minutes.
