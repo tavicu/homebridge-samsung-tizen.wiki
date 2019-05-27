@@ -4,6 +4,9 @@ Inputs have two types. They can open an [Application](https://github.com/tavicu/
 
 You can read more about how those types work in [Switches page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Switches).
 
+**Sometimes Inputs appear like separate accessories. Everything it's ok.  
+HomeKit needs some time to link them. You can read more in [Common Issues page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Common-Issues#--inputs-are-appearing-like-separate-accessories).**
+
 ![](https://octavian.work/ezgif-4-7bbb5c0838bd.gif)
 
 ```
