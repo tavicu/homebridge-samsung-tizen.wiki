@@ -4,7 +4,7 @@ Platform should always be **SamsungTizen** then on the devices you can add your 
 
 The **IP address** and **MAC address** are required in order to send the commands and wake the TV with **WoL** (Wake on LAN) protocol.
 
-Example of basic configuration:
+### Example of basic configuration:
 ```
 "platforms": [
     {
@@ -14,6 +14,27 @@ Example of basic configuration:
                 "name": "Bedroom TV",
                 "ip": "10.20.30.40",
                 "mac": "A0:B1:C2:D3:E4:F5"
+            }
+        ]
+    }
+]
+```
+
+### Example of configuration with multiple TVs:
+```
+"platforms": [
+    {
+        "platform": "SamsungTizen",
+        "devices": [
+            {
+                "name": "Bedroom TV",
+                "ip": "10.20.30.40",
+                "mac": "A0:B1:C2:D3:E4:F5"
+            },
+            {
+                "name": "Living Room TV",
+                "ip": "10.20.30.41",
+                "mac": "A0:B1:C2:D3:E4:F6"
             }
         ]
     }
