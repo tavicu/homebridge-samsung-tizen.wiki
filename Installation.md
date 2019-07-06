@@ -1,5 +1,12 @@
 Follow this page to find out how to install and configure the plugin!
 
+## Requirements to run the plugin
+- Homebridge >= 0.4.48
+- Node.js >= 8.0.0
+- iOS >= 12.2
+
+***
+
 ## 1. Check if TV is compatible
 In order to check access the folowing url `http://TV_IP:8001/api/v2/` (replace TV_IP with your TV IP).
 The page should return informations regarding your TV.
