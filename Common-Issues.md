@@ -3,7 +3,7 @@ Here are listed the most common issues that users had using the plugin.
 
 ## How to open a new Issue
 
-**Before opening an Issue make sure you checked the documentation for a solution to your problem.**
+**Before opening an Issue make sure you checked the documentation for a solution to your problem and that you searched on closed issues.**
 
 Make sure your TV is compatible with the plugin! Check [Installation page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Installation) to see how to do it!
 
