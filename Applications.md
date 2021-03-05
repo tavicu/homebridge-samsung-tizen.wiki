@@ -1,5 +1,3 @@
-# Applications list
-
 We made a table with IDs we know until now but we cannot guarantee that it will work for your TV.
 
 Depending on which year the TV was released and which version of app you have installed, the ID can be different. If these IDs don't work, below you can find instructions on how to get a list with installed applications from your TV.
