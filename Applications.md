@@ -1,13 +1,13 @@
 Below you can find a table with most common apps.
 
-| Application | ID |
-| :------------ | :------------ |
-| YouTube | 111299001912 |
-| Netflix | 11101200001 |
-| HBO GO | 3201706012478 |
-| Internet | org.tizen.browser |
-| Steam Link | 3201702011851 |
-| Prime Video | 3201512006785 |
+| Application | Older TVs (< 2020) | Newer TVs (>= 2020) |
+| :------------ | :------------ | :------------ |
+| YouTube | 111299001912 | 111299001912 |
+| Netflix | 11101200001 | 3201907018807 |
+| HBO GO | 3201706012478 | - |
+| Internet | org.tizen.browser | 3201907018784 |
+| Steam Link | 3201702011851 | - |
+| Prime Video | 3201512006785 | 3201910019365 |
 
 ## Getting list with apps installed on TV
 
