@@ -8,17 +8,12 @@ There is a default mapping of the buttons but you can change it if you want.
 
 | Button | Command |
 | :------------ | :------------ |
-| REWIND | KEY_REWIND |
-| FAST_FORWARD | KEY_FF |
-| NEXT_TRACK | - |
-| PREVIOUS_TRACK | - |
 | ARROW_UP | KEY_UP |
 | ARROW_DOWN | KEY_DOWN |
 | ARROW_LEFT | KEY_LEFT |
 | ARROW_RIGHT | KEY_RIGHT |
 | SELECT | KEY_ENTER |
 | BACK | KEY_RETURN |
-| EXIT | KEY_HOME |
 | PLAY_PAUSE | KEY_PLAY_BACK |
 | INFORMATION | KEY_INFO |
 
@@ -35,7 +30,7 @@ Change buttons to new keys
                 "ip": "10.20.30.40",
                 "mac": "A0:B1:C2:D3:E4:F5",
                 "keys": {
-                    "REWIND": "KEY_REWIND",
+                    "ARROW_UP": "KEY_UP",
                     "SELECT": "KEY_ENTER"
                 }
             }
@@ -55,7 +50,7 @@ You can also send a list of commands to run
                 "ip": "10.20.30.40",
                 "mac": "A0:B1:C2:D3:E4:F5",
                 "keys": {
-                    "REWIND": ["KEY_REWIND", "KEY_REWIND"],
+                    "ARROW_UP": ["KEY_UP", "KEY_UP"],
                     "SELECT": "KEY_ENTER"
                 }
             }
@@ -71,7 +66,7 @@ You can also set the keys so they apply to every device like this
     {
         "platform": "SamsungTizen",
         "keys": {
-            "REWIND": ["KEY_REWIND", "KEY_REWIND"],
+            "ARROW_UP": "KEY_UP",
             "SELECT": "KEY_ENTER"
         },
         "devices": [
