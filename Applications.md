@@ -4,12 +4,56 @@ Depending on which year the TV was released and which version of app you have in
 
 | Application | Older TVs (< 2020) | Newer TVs (>= 2020) |
 | :------------ | :------------ | :------------ |
-| YouTube | 111299001912 | 111299001912 |
 | Netflix | 11101200001 | 3201907018807 |
+| YouTube | 111299001912 | 111299001912 |
+| YouTube Kids | - | 3201611010983 |
 | HBO GO | 3201706012478 | - |
-| Internet | org.tizen.browser | 3201907018784 |
-| Steam Link | 3201702011851 | - |
+| Plex | 3201512006963 | 3201512006963 |
 | Prime Video | 3201512006785 | 3201910019365 |
+| Rakuten TV | 3201511006428 | 3201511006428 |
+| Disney+ | 3201901017640 | 3201901017640 |
+| NOW TV | 3201603008746 | 3201603008746 |
+| NOW PlayTV | 3202011022131 | - |
+| VOYO.RO | 111299000769 | - |
+| Discovery+ | - | 3201803015944 |
+| Apple TV | - | 3201807016597 |
+| Apple Music | - | 3201908019041 |
+| Spotify | 3201606009684 | 3201606009684 |
+| TIDAL | 3201805016367 | - |
+| TuneIn | 121299000101 | - |
+| Deezer | 3201608010191 | - |
+| Radio UK | 3201711015226 | - |
+| Radio WOW | 3202012022468 | - |
+| Steam Link | 3201702011851 | - |
+| Gallery | 3201710015037 | 3201710015037 |
+| Internet | org.tizen.browser | 3201907018784 |
+| Focus Sat | 3201906018693 | - |
+| PrivacyChoices | 3201909019271 | - |
+| AntenaPlay.ro | 3201611011005 | - |
+| Eurosport Player | 3201703012079 | 3201703012079 |
+| EduPedia | 3201608010385 | - |
+| BBC News | 3201602007865 | 3201602007865 |
+| BBC Sounds | - | 3202003020365 |
+| BBC iPlayer | - | 3201601007670 |
+| The Weather Network | 111399000741 | - |
+| Orange TV Go | 3201710014866 | - |
+| Facebook Watch | 11091000000 | 11091000000 |
+| ITV Hub | 121299000089 | 121299000089 |
+| UKTV Play | - | 3201806016432 |
+| All 4 | - | 111299002148 |
+| Explore Google Assistant | - | 3202004020674 |
+| Amazon Alexa | - | 3202004020626 |
+| My5 | 121299000612 | 121299000612 |
+| SmartThings | 3201710015016 | 3201910019378 |
+| BritBox | - | 3201909019175 |
+| TikTok | - | 3202008021577 |
+| RaiPlay | - | 111399002034 |
+| DAZN | - | 3201806016390 |
+| McAfee Security | 3201612011418 | - |
+| hayu | 3201806016381 | - |
+| Tubi Free Movies ＆ TV | - | 3201504001965 |
+| CTV | - | 3201506003486 |
+| Crave | - | 3201506003488 |
 
 # Getting list with installed applications from your TV
 
@@ -47,4 +91,18 @@ Another option is to set the `app_list` to `true` in the config file.
 
 ## Newer TVs (Model year >= 2020)
 
-_In Working - Soon_
+Unfortunately Samsung decided to remove the API that we used to get installed applications.
+The good news is that we still have an option available that will require installing Tizen Studio on your personal computer.
+
+1. Download and install **Tizen Studio** and **TV Extension**. https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/installing-tv-sdk.html
+
+2. Put your TV in Developer Mode and set the IP of your PC where you installed Tizen Studio. https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html
+
+3. In Tizen Studio Device Manager, right click on the entry with your TV and select `Installed Web App List` from the dropdown.
+If you can't see `Installed Web App List` in the dropdown, make sure you installed the TV Extenstion from the first step!
+
+4. A list with all installed applications should appear. 
+
+5. As ID use the value from `App ID - WAS`.
+
+6. You can uninstall Tizen Studio now.
