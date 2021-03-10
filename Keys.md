@@ -1,3 +1,5 @@
+**Note: This keys will not appear anywhere in the Home app! They are designed for Remote from Control Center!**
+
 Since iOS 12.2 TVs can be controled from Remote Control.
 
 There is a default mapping of the buttons but you can change it if you want.
