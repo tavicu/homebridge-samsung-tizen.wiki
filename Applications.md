@@ -63,6 +63,8 @@ Unfortunately starting with 2020 Samsung removed the automatic way of retrieving
 
 Please follow the instructions below matching your model year. If you don't know which year your TV is from, please do your own research on Google by TV model number. You will find everything you need on Samsung's website.
 
+If you find an application that is not in our table, please open an Issue so we can add it :)
+
 ## Older TVs (Model year < 2020)
 
 Start the homebridge server with **tizen-apps** as parameter (`homebridge tizen-apps`) and it will show a table with all the apps that are installed on the TV.
