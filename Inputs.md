@@ -15,7 +15,7 @@ HomeKit needs some time to link them. You can read more in [Common Issues page](
     "ip": "10.20.30.40",
     "mac": "A0:B1:C2:D3:E4:F5",
     "inputs": [
-        {"name": "Live TV", "type": "command", "value": ["KEY_SOURCE", "KEY_LEFT*3", "KEY_ENTER"]},
+        {"name": "Live TV", "type": "command", "value": "KEY_SOURCE,KEY_LEFT*3,KEY_ENTER"},
         {"name": "Netflix", "type": "app", "value": "11101200001"}
     ]
 }
