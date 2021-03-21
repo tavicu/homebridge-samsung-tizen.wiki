@@ -8,6 +8,7 @@ Depending on which year the TV was released and which version of app you have in
 | YouTube | 111299001912 | 111299001912 |
 | YouTube Kids | - | 3201611010983 |
 | HBO GO | 3201706012478 | - |
+| HBO Max | - | 3201601007230 |
 | Plex | 3201512006963 | 3201512006963 |
 | Prime Video | 3201512006785 | 3201910019365 |
 | Rakuten TV | 3201511006428 | 3201511006428 |
