@@ -6,9 +6,11 @@ Depending on which year the TV was released and which version of app you have in
 | :------------ | :------------ | :------------ |
 | Netflix | 11101200001 | 3201907018807 |
 | YouTube | 111299001912 | 111299001912 |
+| YouTube TV | - | 3201707014489 |
 | YouTube Kids | - | 3201611010983 |
 | HBO GO | 3201706012478 | - |
 | HBO Max | - | 3201601007230 |
+| Hulu | - | 3201601007625 |
 | Plex | 3201512006963 | 3201512006963 |
 | Prime Video | 3201512006785 | 3201910019365 |
 | Rakuten TV | 3201511006428 | 3201511006428 |
@@ -42,6 +44,7 @@ Depending on which year the TV was released and which version of app you have in
 | ITV Hub | 121299000089 | 121299000089 |
 | UKTV Play | - | 3201806016432 |
 | All 4 | - | 111299002148 |
+| VUDU | - | 111012010001 |
 | Explore Google Assistant | - | 3202004020674 |
 | Amazon Alexa | - | 3202004020626 |
 | My5 | 121299000612 | 121299000612 |
