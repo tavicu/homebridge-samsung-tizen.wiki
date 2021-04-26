@@ -7,7 +7,7 @@ Depending on which year the TV was released and which version of app you have in
 | Netflix | 11101200001 | 3201907018807 |
 | YouTube | 111299001912 | 111299001912 |
 | YouTube TV | - | 3201707014489 |
-| YouTube Kids | - | 3201611010983 |
+| YouTube Kids | 3201611010983 | 3201611010983 |
 | HBO GO | 3201706012478 | - |
 | HBO Max | - | 3201601007230 |
 | Hulu | - | 3201601007625 |
@@ -57,7 +57,10 @@ Depending on which year the TV was released and which version of app you have in
 | hayu | 3201806016381 | - |
 | Tubi Free Movies ＆ TV | - | 3201504001965 |
 | CTV | - | 3201506003486 |
-| Crave | - | 3201506003488 |
+| Crave | 3201506003488 | 3201506003488 |
+| MLB | 3201603008210 | - |
+| Love Nature 4K | 3201703012065 | - |
+| SiriusXM | 111399002220 | - |
 
 # Getting list with installed applications from your TV
 
