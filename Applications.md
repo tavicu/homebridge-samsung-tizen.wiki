@@ -103,7 +103,7 @@ Another option is to set the `app_list` to `true` in the config file.
 Unfortunately Samsung decided to remove the API that we used to get installed applications.
 The good news is that we still have an option available that will require installing Tizen Studio on your personal computer.
 
-1. Download and install **Tizen Studio** and **TV Extension**. https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/installing-tv-sdk.html
+1. Download and install **Tizen Studio** and **TV Extensions-<version>**. https://developer.samsung.com/smarttv/develop/getting-started/setting-up-sdk/installing-tv-sdk.html
 
 2. Put your TV in Developer Mode and set the IP of your PC where you installed Tizen Studio. https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html
 
