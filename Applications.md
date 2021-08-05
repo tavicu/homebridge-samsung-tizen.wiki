@@ -61,6 +61,12 @@ Depending on which year the TV was released and which version of app you have in
 | MLB | 3201603008210 | - |
 | Love Nature 4K | 3201703012065 | - |
 | SiriusXM | 111399002220 | - |
+| 7plus | 3201803015934 | - |
+| 9Now | 3201607010031 | - |
+| Kayo Sports | 3201910019354 | - |
+| ABC iview | 3201812017479 | - |
+| 10 play | 3201812017479 | - |
+| Telstra TV Box Office | 11101000407 | - |
 
 # Getting list with installed applications from your TV
 
