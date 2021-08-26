@@ -67,6 +67,9 @@ Depending on which year the TV was released and which version of app you have in
 | ABC iview | 3201812017479 | - |
 | 10 play | 3201812017479 | - |
 | Telstra TV Box Office | 11101000407 | - |
+| Telecine | 3201604009182 | - |
+| globoplay | 3201908019022 | - |
+| DIRECTV GO | 3201907018786 | - |
 
 # Getting list with installed applications from your TV
 
