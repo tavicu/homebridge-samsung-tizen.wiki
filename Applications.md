@@ -21,6 +21,7 @@ Depending on which year the TV was released and which version of app you have in
 | Discovery+ | - | 3201803015944 |
 | Apple TV | - | 3201807016597 |
 | Apple Music | - | 3201908019041 |
+| Amazon Music | 3201710014874 | - |
 | Spotify | 3201606009684 | 3201606009684 |
 | TIDAL | 3201805016367 | - |
 | TuneIn | 121299000101 | - |
@@ -77,6 +78,8 @@ Depending on which year the TV was released and which version of app you have in
 | Security Center | - | 3202009021877 |
 | Google Duo | - | 3202008021439 |
 | Kidoodle.TV FREE, KidSafe Videos | - | 3201910019457 |
+| Emby | - | vYmY3ACVaa.emby |
+
 
 # Getting list with installed applications from your TV
 
