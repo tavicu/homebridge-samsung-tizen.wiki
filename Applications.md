@@ -79,6 +79,12 @@ Depending on which year the TV was released and which version of app you have in
 | Google Duo | - | 3202008021439 |
 | Kidoodle.TV FREE, KidSafe Videos | - | 3201910019457 |
 | Emby | - | vYmY3ACVaa.emby |
+| Pathe Thuis | - | 3201506003175 |
+| Canaal Digitaal | - | 3201803015869 |
+| NL Ziet | - | 3202012022421 |
+| NPO | - | 3201706014250 |
+| Kijk | - | 3201901017768 |
+| Videoland | - | 3201810017074 |
 
 
 # Getting list with installed applications from your TV
