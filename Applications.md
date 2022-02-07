@@ -85,6 +85,18 @@ Depending on which year the TV was released and which version of app you have in
 | NPO | - | 3201706014250 |
 | Kijk | - | 3201901017768 |
 | Videoland | - | 3201810017074 |
+| Universal Guide | 3201710015067 | - |
+| CANAL+ | - | 3201606009910 |
+| Molotov | - | 3201611011210 |
+| OQEE by Free | - | 3202103023185 |
+| B.tv | - | 3201910019420 |
+| RMC Sport | - | 3201704012212 |
+| Telefoot | - | 3202008021462 |
+| Playzer | - | 3201810017091 |
+| OCS | - | 3201703012029 |
+| ARTE | - | 3202011022316 |
+| Benshi | - | 3202007021336 |
+| france.tv | - | 3202103023232 |
 
 
 # Getting list with installed applications from your TV
