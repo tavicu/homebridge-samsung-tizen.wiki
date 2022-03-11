@@ -21,7 +21,7 @@ In order to connect with SmartThings API we will need two keys, `api_key` which 
 2. Login with the same credentials you used in the SmartThings app
 3. Click on `Generate new token`
 4. On `Token Name` insert a name for your token so you will be able to identify it. For example `Homebridge Samsung-Tizen`
-5. On `Authorized Scopes` you can select all checkboxes. If you don't want to the minimum you need to select is all from `Devices`, `Installed Applications`, `Applications`, `Channels`, `Custom Capabilites` and `Device Profiles`
+5. On `Authorized Scopes` you can select all checkboxes. I suggest selecting everything from the list because I don't know what features will be included in a future version or what SmartThings API want to access when you use one of the feature. If you don't want to select everything the minimum you need is all from `Devices`, `Installed Applications`, `Applications`, `Channels`, `Custom Capabilites` and `Device Profiles`. But again, depending on the features you may get Unauthorized response from SmartThings API
 6. Click `Generate token` on the lower part of the screen
 7. Copy the token key! Please make sure you copy it now because after refresh you will not be able to see the token key ever again and you will have to generate a new token.
 
