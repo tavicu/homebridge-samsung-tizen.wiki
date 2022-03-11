@@ -1,5 +1,6 @@
 - [Home](https://github.com/tavicu/homebridge-samsung-tizen/wiki)
 - [Installation](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Installation)
+- [SmartThings Setup](https://github.com/tavicu/homebridge-samsung-tizen/wiki/SmartThings-Setup)
 - [Configuration](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Configuration)
 	- [Inputs](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Inputs)
 	- [Switches](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Switches)
