@@ -71,7 +71,7 @@ If you have multiple devices you can set the `api_key` as general and it will ap
             "device_id": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXX"
         },
         {
-            "name": "Living ROom TV",
+            "name": "Living Room TV",
             "ip": "10.20.30.40",
             "mac": "A0:B1:C2:D3:E4:F5",
             "device_id": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXX"
