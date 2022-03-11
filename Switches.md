@@ -24,10 +24,13 @@ This for example will: Set a sleep time for 60 minutes, mute the TV, change the 
 | :------------ | :------------ |
 | name | **Required** Name of the switch for HomeKit. The device name will be appended |
 | [power](#power) | Power on TV before running actions |
-| [app](#application) | Open a selected application. You can get the application id from [Applications page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Applications) |
 | [sleep](#sleep) | This will turn OFF the TV after a specific time |
 | [mute](#mute) | Send the mute command |
+| [app](#application) | Open a selected application. You can get the application id from [Applications page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Applications) |
+| [input](#input) | Select a specific input. [Read more](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Inputs) |
 | [channel](#channel) | Switch TV to a channel |
+| [picture_mode](#picture_mode) | Set picture mode of TV |
+| [volume](#volume) | Set audio volume of TV |
 | [command](#command) | Send command(s) to TV. You can find [examples below]() |
 
 ### Power
@@ -38,18 +41,6 @@ Setting the `power` parameter to `true` will first turn ON the TV then run other
 Example of sending the `KEY_VOLUP` command after the TV will be turned ON:
 ```
 {"name": "Command 1", "power": true, "command": "KEY_VOLUP"}
-```
-
-
-### Application
-
-You have the option to open an application that is installed on the TV.
-
-Check the [Applications page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Applications) where you can find more informations on how to get the ids of applications.
-
-Example of opening the Netflix app:
-```
-{"name": "Netflix", "app": "11101200001"}
 ```
 
 
@@ -75,6 +66,31 @@ Example of command:
 {"name": "Mute", "mute": true}
 ```
 
+
+### Application
+
+You have the option to open an application that is installed on the TV.
+
+Check the [Applications page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Applications) where you can find more informations on how to get the ids of applications.
+
+Example of opening the Netflix app:
+```
+{"name": "Netflix", "app": "11101200001"}
+```
+
+
+### Input
+
+To use this feature you must have SmartThings API configured. Please follow this guide https://github.com/tavicu/homebridge-samsung-tizen/wiki/SmartThings-Setup
+
+Possible `values`: `digitalTv`, `USB`, `HDMI1`, `HDMI2`, `HDMI3`, `HDMI4`, `HDMI5`, `HDMI6`
+
+Example of changing the input source to `HDMI1`:
+```
+{"name": "My Xbox", "input": "HDMI1"}
+```
+
+
 ### Channel
 
 Change the TV to a specific channel.
@@ -83,6 +99,19 @@ Example of changing to channel 13:
 ```
 {"name": "Ch 13", "channel": 13}
 ```
+
+
+### Picture mode
+
+To use this feature you must have SmartThings API configured. Please follow this guide https://github.com/tavicu/homebridge-samsung-tizen/wiki/SmartThings-Setup
+
+Possible `values`: `Dynamic`, `Standard`, `Natural`, `Movie`
+
+Example of changing the input source to `HDMI1`:
+```
+{"name": "Picture Movie", "picture_mode": "Movie"}
+```
+
 
 ### Command
 
