@@ -36,7 +36,7 @@ HomeKit needs some time to link them. You can read more in [Common Issues page](
 ### Input type `input`
 In order to use this type you must setup SmartThings API! Read over here how to do it: https://github.com/tavicu/homebridge-samsung-tizen/wiki/SmartThings-Setup
 
-At the moment these are the possible `values` for this input type: `digitalTv`, `USB`, `HDMI1`, `HDMI2`, `HDMI3`, `HDMI4`, `HDMI5`, `HDMI6`
+Possible `values` for this input type: `digitalTv`, `USB`, `HDMI1`, `HDMI2`, `HDMI3`, `HDMI4`, `HDMI5`, `HDMI6`
 
 ```
 {
