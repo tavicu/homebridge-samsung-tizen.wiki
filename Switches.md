@@ -29,7 +29,7 @@ This for example will: Set a sleep time for 60 minutes, mute the TV, change the 
 | [app](#application) | Open a selected application. You can get the application id from [Applications page](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Applications) |
 | [input](#input) | Select a specific input. [Read more](https://github.com/tavicu/homebridge-samsung-tizen/wiki/Inputs) |
 | [channel](#channel) | Switch TV to a channel |
-| [picture_mode](#picture_mode) | Set picture mode of TV |
+| [picture_mode](#picture-mode) | Set picture mode of TV |
 | [volume](#volume) | Set audio volume of TV |
 | [command](#command) | Send command(s) to TV. You can find [examples below]() |
 
