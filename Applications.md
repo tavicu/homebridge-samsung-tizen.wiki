@@ -18,6 +18,7 @@ Depending on which year the TV was released and which version of app you have in
 | NOW TV | 3201603008746 | 3201603008746 |
 | NOW PlayTV | 3202011022131 | - |
 | VOYO.RO | 111299000769 | - |
+| Pluto TV | 3201808016802 | 3201808016802 |
 | Discovery+ | - | 3201803015944 |
 | Apple TV | - | 3201807016597 |
 | Apple Music | - | 3201908019041 |
