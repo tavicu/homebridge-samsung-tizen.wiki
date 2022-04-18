@@ -98,6 +98,9 @@ Depending on which year the TV was released and which version of app you have in
 | ARTE | - | 3202011022316 |
 | Benshi | - | 3202007021336 |
 | france.tv | - | 3202103023232 |
+| Mako | - | 3201506003716 |
+| Reshet13 | - | 3201812017600 |
+| Kan11 | - | 3201803015997 |
 
 
 # Getting list with installed applications from your TV
