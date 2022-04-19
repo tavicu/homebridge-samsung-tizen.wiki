@@ -101,6 +101,10 @@ Depending on which year the TV was released and which version of app you have in
 | Mako | - | 3201506003716 |
 | Reshet13 | - | 3201812017600 |
 | Kan11 | - | 3201803015997 |
+| Movistar TV Chile | 111299001957 | - |
+| Estadio TNT Sports | 3201712015454 | - |
+| 13 Now | 3201905018499 | - |
+| Mi Perro Chocolo | 3201706014259 | - |
 
 
 # Getting list with installed applications from your TV
