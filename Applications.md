@@ -105,6 +105,7 @@ Depending on which year the TV was released and which version of app you have in
 | Estadio TNT Sports | 3201712015454 | - |
 | 13 Now | 3201905018499 | - |
 | Mi Perro Chocolo | 3201706014259 | - |
+| Blackdove Video Art | - | 3201705012375 |
 
 
 # Getting list with installed applications from your TV
