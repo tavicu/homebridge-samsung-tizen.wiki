@@ -20,6 +20,8 @@ Depending on which year the TV was released and which version of app you have in
 | VOYO.RO | 111299000769 | - |
 | Pluto TV | 3201808016802 | 3201808016802 |
 | Discovery+ | - | 3201803015944 |
+| IPTV Smarters | - | 3201812017585 |
+| IPTV Smarters Pro | - | 3202009021808 |
 | Apple TV | - | 3201807016597 |
 | Apple Music | - | 3201908019041 |
 | Amazon Music | 3201710014874 | - |
