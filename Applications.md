@@ -112,6 +112,7 @@ Depending on which year the TV was released and which version of app you have in
 | ESPN | - | 3201708014618 |
 | Peacock TV | - | 3202006020991 |
 | AMC | - | 3201811017337 |
+| Showmax | - | 3201506002963 |
 
 
 # Getting list with installed applications from your TV
