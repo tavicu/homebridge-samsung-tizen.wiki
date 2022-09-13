@@ -116,6 +116,7 @@ Depending on which year the TV was released and which version of app you have in
 | TMobile TV | - | 3202008021516 |
 | RTL XL (nieuw) | - | 3201906018642 |
 | Viaplay | - | 11111300404 |
+| Xbox | - | 3202203026799 |
 
 
 # Getting list with installed applications from your TV
