@@ -108,7 +108,7 @@ Depending on which year the TV was released and which version of app you have in
 | 13 Now | 3201905018499 | - |
 | Mi Perro Chocolo | 3201706014259 | - |
 | Blackdove Video Art | - | 3201705012375 |
-| Paramount+ | - | 3201710014981 |
+| Paramount+ | - | 3201710014981 / 3202110025305 |
 | ESPN | - | 3201708014618 |
 | Peacock TV | - | 3202006020991 |
 | AMC | - | 3201811017337 |
@@ -117,6 +117,10 @@ Depending on which year the TV was released and which version of app you have in
 | RTL XL (nieuw) | - | 3201906018642 |
 | Viaplay | - | 11111300404 |
 | Xbox | - | 3202203026799 |
+| KPN iTV | - | 3201803015963 |
+| Twitch | - | 3202203026841 |
+| Shudder | - | 3201902017887 |
+
 
 
 # Getting list with installed applications from your TV
